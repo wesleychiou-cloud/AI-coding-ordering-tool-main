@@ -11,9 +11,9 @@
 // --- 設定 ---
 const CONFIG = {
     // 請填入您的 GCP Client ID
-    CLIENT_ID: '',
+    CLIENT_ID: '860513351273-i0omrqtecrqk8lnnt6s0kt921n6naehj.apps.googleusercontent.com',
     // 請填入您的 Google Sheet ID
-    SPREADSHEET_ID: '',
+    SPREADSHEET_ID: '1Tj-ayrF8b24bT4auzO9WThGwnpBPoxYSxrvaSEQzQss',
 
     // Google Sheets Discovery Doc
     DISCOVERY_DOC: 'https://sheets.googleapis.com/$discovery/rest?version=v4',
